@@ -1,0 +1,9 @@
+# Terrain map: appears as a PLAY card. Seed words hash stably.
+id=example_pack.green_hills
+name=Green Hills
+description=Rolling temperate hills from the example mod
+biome=temperate
+seed=greenhills
+sizeMeters=700
+towns=3
+recommendedPlayers=32

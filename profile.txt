@@ -1,0 +1,60 @@
+# NewEngine profile - edit freely; unknown lines are ignored on load.
+version=1
+
+# character (strings are percent-encoded, %20 = space)
+name=PLAYER
+level=42
+xp=640
+xpForNextLevel=1000
+title=
+body=body_mp_usmc_assault
+head=head_mp_usmc_tactical_mich
+idle=casual_stand_idle
+
+# currencies
+currency.bp=12500
+currency.gcoin=450
+
+# items (acquired = unix seconds)
+item=uid:1 def:head_tactical_mich count:1 favorite:0 new:0 acquired:0
+item=uid:2 def:head_cap count:1 favorite:0 new:1 acquired:0
+item=uid:3 def:torso_assault count:1 favorite:0 new:0 acquired:0
+item=uid:4 def:torso_jacket count:1 favorite:0 new:1 acquired:0
+item=uid:5 def:legs_cargo count:1 favorite:0 new:0 acquired:0
+item=uid:6 def:feet_boots count:1 favorite:0 new:0 acquired:0
+item=uid:7 def:backpack_3 count:1 favorite:0 new:0 acquired:0
+item=uid:8 def:weapon_m416 count:1 favorite:0 new:0 acquired:0
+item=uid:9 def:emote_wave count:1 favorite:0 new:0 acquired:0
+
+# equipped (slot = item def id)
+equip.Head=head_tactical_mich
+equip.Torso=torso_assault
+equip.Legs=legs_cargo
+equip.Feet=feet_boots
+equip.Backpack=backpack_3
+equip.Primary=weapon_m416
+equip.Emote=emote_wave
+
+# character presets (slot = item def id)
+activePreset=0
+preset=idx:0 name:Starter Head:head_tactical_mich Torso:torso_assault Legs:legs_cargo Feet:feet_boots Backpack:backpack_3 Primary:weapon_m416 Emote:emote_wave
+
+# ranked / season / missions / season pass
+season.id=7
+season.prevId=0
+season.prevPoints=0
+ranked.points=0
+ranked.best=0
+ranked.seasonBest=0
+ranked.matches=0
+ranked.wins=0
+ranked.top10s=0
+ranked.kills=0
+ranked.lastDelta=0
+pass.xp=0
+pass.premium=0
+pass.claimedFree=0
+pass.claimedPremium=0
+missions.dailyPeriod=20815
+missions.weeklyPeriod=2973
+progression.lastMatchId=0

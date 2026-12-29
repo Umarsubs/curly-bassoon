@@ -1,0 +1,23 @@
+# replaces= a base weapon id to override it next match
+# (base.ar416 / base.smg9 / base.sr98 / base.sg12 / base.p9).
+# Without replaces=, use id=example_pack.<name> for a new weapon
+# in the registry.
+id=example_pack.ar416_tuned
+replaces=base.ar416
+name=AR-416 Tuned
+class=ar
+ammo=medium
+modes=auto,semi
+rpm=720
+damage=21
+rangeFull=50
+rangeMin=150
+muzzleVelocity=900
+magSize=35
+reloadTime=2.0
+hipSpreadDeg=1.8
+adsSpreadDeg=0.05
+recoilPitch=0.44
+recoilYaw=0.14
+viewModel=view_ar416
+worldModel=world_ar416

@@ -1,0 +1,8 @@
+# Example mod - copy this folder to start your own. See docs/MODS.md.
+id=example_pack
+name=Example Pack
+version=1.0.0
+author=NewEngine
+description=One custom map, one weapon override and one cosmetic, all data files.
+api=1
+priority=0

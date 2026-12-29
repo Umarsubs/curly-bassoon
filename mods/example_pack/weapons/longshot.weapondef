@@ -1,0 +1,25 @@
+# A brand-new gun (no replaces=): it joins the ground-loot pool
+# next match with a procedural viewmodel built from these stats -
+# long barrel (rangeFull/muzzleVelocity), scope tube (adsZoom),
+# small magazine. See docs/MODS.md "Weapons".
+id=example_pack.longshot
+name=Longshot DMR
+class=dmr
+ammo=heavy
+modes=semi
+rpm=240
+damage=48
+headshotScale=2.2
+rangeFull=140
+rangeMin=320
+damageMinScale=0.7
+muzzleVelocity=920
+adsZoom=3.5
+magSize=10
+reloadTime=2.6
+tacticalReloadTime=2.1
+adsTime=0.34
+hipSpreadDeg=3.4
+adsSpreadDeg=0.03
+recoilPitch=1.15
+recoilYaw=0.22

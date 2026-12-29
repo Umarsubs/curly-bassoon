@@ -1,0 +1,9 @@
+# Mod cosmetics are free and granted when the mod is enabled.
+id=example_pack.golden_cap
+name=Golden Cap
+description=Example mod cosmetic
+slot=head
+rarity=epic
+color=d4af37
+accentColor=fff2b0
+style=0
